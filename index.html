@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jasurbek Ilhomjonov | Frontend & Backend Developer</title>
+    <meta
+      name="description"
+      content="Jasurbek Ilhomjonov: portfolio, projects and contacts."
+    />
+    <meta property="og:title" content="Jasurbek Ilhomjonov" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://jasurbekportfolio.vercel.app/" />
+    <link rel="icon" href="./src/img/logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jasurbek Ilhomjonov",
+        "url": "https://jasurbekportfolio.vercel.app/",
+        "sameAs": ["https://github.com/Ilhomjonov2011"]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        const t = localStorage.theme || "system";
+        document.documentElement.classList.toggle(
+          "dark",
+          t === "dark" ||
+            (t === "system" &&
+              matchMedia("(prefers-color-scheme: dark)").matches),
+        );
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

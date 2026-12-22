@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jasurbekportfolio.vercel.app/sitemap.xml
